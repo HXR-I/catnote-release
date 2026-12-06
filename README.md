@@ -14,7 +14,7 @@ CatNote 是一个**本地优先的 AI 学习笔记工作台与知识图谱阅读
 | :--- | :--- | :--- |
 | **Mac (Apple Silicon M1/M2/M3/M4)** | `CatNote-macOS-AppleSilicon.zip` | 解压后双击 `启动 CatNote.command` |
 | **Mac (Intel 芯片)** | `CatNote-macOS-Intel.zip` | 解压后双击 `启动 CatNote.command` |
-| **Windows 10 / 11 (64 位)** | `CatNote-Windows-x64.zip` | 解压后双击 `启动 CatNote.bat` |
+| **Windows 10 / 11 (64 位)** | `CatNote-Windows-x64.zip` | 解压后直接双击 `catnote.exe`（后台静默运行，在设置页可关闭服务） |
 
 👉 前往下载最新压缩包：**[GitHub Releases (latest)](https://github.com/HXR-I/catnote-release/releases/tag/latest)**
 
