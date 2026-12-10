@@ -2,7 +2,7 @@
 
 CatNote 是一个**本地优先的 AI 学习笔记工作台与知识图谱阅读器**。
 
-本仓库用于托管 CatNote 的全平台单文件绿色安装包与在线热更清单（每次源码更新会自动构建发布到 [Latest Release](https://github.com/HXR-I/catnote-release/releases/tag/latest)）。
+本仓库在 `vX.Y.Z` 正式版本中提供各平台的 CatNote 安装包。
 
 ---
 
@@ -16,7 +16,7 @@ CatNote 是一个**本地优先的 AI 学习笔记工作台与知识图谱阅读
 | **Mac (Intel 芯片)** | `CatNote-macOS-Intel.zip` | 解压后双击 `启动 CatNote.command` |
 | **Windows 10 / 11 (64 位)** | `CatNote-Windows-x64.zip` | 解压后直接双击 `catnote.exe`（后台静默运行，在设置页可关闭服务） |
 
-👉 前往下载最新压缩包：**[GitHub Releases (latest)](https://github.com/HXR-I/catnote-release/releases/tag/latest)**
+**[下载最新正式版本](https://github.com/HXR-I/catnote-release/releases/latest)**
 
 ---
 
@@ -44,7 +44,7 @@ CatNote 是一个**本地优先的 AI 学习笔记工作台与知识图谱阅读
 
 ## 一键热更（在线自动升级）
 
-- 每次启动 CatNote 时，应用会在后台检查 [Latest Release](https://github.com/HXR-I/catnote-release/releases/tag/latest) 的 `manifest.json`。
+- 每次启动 CatNote 时，应用会在后台读取 [`updates` 热更新通道](https://github.com/HXR-I/catnote-release/releases/tag/updates) 的 `manifest.json`。此预发布通道仅供应用内更新使用。
 - 发现新版本后，界面顶部会自动弹出更新提示条：
   1. 点击 **「一键热更」**，程序会自动流式下载对应平台的最新可执行文件；
   2. 强制进行 **SHA-256 完整性校验** 后原子替换并自动重启刷新页面（全部过程约数秒，你的本地笔记与配置完全不受影响）；
