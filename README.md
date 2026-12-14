@@ -10,9 +10,9 @@ CatNote 是一个**本地优先的 AI 学习笔记工作台与知识图谱阅读
 
 | 适用电脑 | 下载文件 | 安装与启动 |
 | :--- | :--- | :--- |
-| **Mac (Apple Silicon M1/M2/M3/M4)** | `CatNote_<版本>_aarch64.dmg`（或 `CatNote-aarch64-apple-darwin.app.zip`） | 打开 `.dmg` 将 `CatNote.app` 拖入应用程序目录（或解压 `.app.zip` 后直接打开） |
-| **Mac (Intel 芯片)** | `CatNote_<版本>_x64.dmg`（或 `CatNote-x86_64-apple-darwin.app.zip`） | 打开 `.dmg` 将 `CatNote.app` 拖入应用程序目录（或解压 `.app.zip` 后直接打开） |
-| **Windows 10 / 11 (64 位)** | `CatNote_<版本>_x64-setup.exe` | 双击运行安装向导，安装完成后从桌面或开始菜单启动 |
+| **Mac · Apple 芯片（M 系列）** | `CatNote-<版本>-macOS-Apple-Silicon.dmg`（或 `CatNote-<版本>-macOS-Apple-Silicon.app.zip`） | 打开 `.dmg` 将 `CatNote.app` 拖入应用程序目录（或解压 `.app.zip` 后直接打开） |
+| **Mac · Intel 芯片** | `CatNote-<版本>-macOS-Intel.dmg`（或 `CatNote-<版本>-macOS-Intel.app.zip`） | 打开 `.dmg` 将 `CatNote.app` 拖入应用程序目录（或解压 `.app.zip` 后直接打开） |
+| **Windows 10 / 11 · 64 位** | `CatNote-<版本>-Windows-x64-Setup.exe` | 双击运行安装向导，安装完成后从桌面或开始菜单启动 |
 
 > 桌面客户端启动时检查更新，发现新版本后可下载安装经过签名校验的更新包。
 
